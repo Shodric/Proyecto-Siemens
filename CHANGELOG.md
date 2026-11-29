@@ -10,3 +10,4 @@
     - `PanelCdTE`
     - `PanelPerovskita`
     - `PanelOPV`
+- Se corrigió la unidad de consumo mensual de mWh a kWh en 01.Exploracion_de_fuente.ipynb.
