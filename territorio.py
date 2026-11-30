@@ -12,13 +12,17 @@ from shapely.geometry import Point, shape
 from mes import Mes
 from provincia import Provincia
 
+datos = pd.read_csv("data.csv")
+
 class Territorio:
     def __init__(self, nombre: str, latitud: float, longitud: float):
         self.nombre = nombre
+        """Nombre de la Provincia"""
         self.latitud = latitud
+        """Latitud de la capital de la provincia"""
         self.longitud = longitud
+        """Longitud de la capital de pa provincia"""
 
-        datos = pd.read_csv("data2.csv")
         punto = Point(longitud, latitud)
         distancias = datos["geojson"].apply(lambda geo: shape(json.loads(geo)).distance(punto))
         fila = datos.loc[distancias.idxmin()]
@@ -32,7 +36,6 @@ class Territorio:
 
 
 def territorio_desde(provincia: Provincia) -> Territorio:
-    datos = pd.read_csv("data2.csv")
 
     # Busca la capital por el ID definido en el enum Provincia.
     for geojson in datos["geojson"]:
