@@ -13,3 +13,5 @@ class Mes(Enum):
     OCTUBRE = "oct"
     NOVIEMBRE = "nov"
     DICIEMBRE = "dic"
+
+DIAS_POR_MES = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
