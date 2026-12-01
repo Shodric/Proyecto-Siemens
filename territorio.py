@@ -1,9 +1,3 @@
-""" AYUDA DE LA IA
-
-Quiero rellenar un objeto con los datos de mi CSV para no rellenar manualmente provincia por provincia con sus valores.
-
-"""
-
 import json
 
 import pandas as pd
