@@ -1,4 +1,5 @@
 pandas
-math
 numpy
 jupyterlab
+matplotlib
+shapely
