@@ -14,6 +14,11 @@ class Panel:
         self.factor_perdida = factor_perdida
         """Rendimiento real (Se suele perder energia por calor y cables)"""
 
+    def produccion_por_area(self, area_m2: float, dias: int, horas_sol_pico: float) -> float:
+        """Estima los kWh del período a partir de la superficie de paneles."""
+        eficiencia = self.eficiencia / 100
+        return area_m2 * horas_sol_pico * eficiencia * self.factor_perdida * dias
+
     def produccion_por_unidad_instalada(self, cantidad: int, horas_sol_pico: float) -> float:
         """
         Calcula los kWh diarios generados por N paneles usando su factor de pérdida
