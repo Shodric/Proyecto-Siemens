@@ -2,6 +2,8 @@
 
 *Conoce la producción de ENERGIA SOLAR por provincia, mes y tipo de panel*
 
+[Abrir el notebook de la calculadora](main.ipynb)
+
 > "La energía solar es la única respuesta para que la humanidad alcance la libertad energética." - Elon Musk
 
 -----
@@ -105,6 +107,10 @@ Creamos `Graficador` el cual nos permitira generar graficos personalizados para 
 ### Produccion mensual
 
 ![Produccion mensual](graficos/produccion_mensual.png)
+
+### Resultado de la instalación
+
+![Balance de consumo, producción solar, cobertura y ahorro estimado](graficos/resultado.png)
 
 -----
 
